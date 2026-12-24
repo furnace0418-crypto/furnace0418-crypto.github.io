@@ -119,7 +119,7 @@
 @media(prefers-reduced-motion:reduce){#work .directory-scene,#work .directory-progress-track>span{transition:none;filter:none;transform:none}}
 
 /* Pinned editorial composition: the canvas stays still while its content changes. */
-#work.directory-expanded{background-color:#0e0f0f!important;background-image:linear-gradient(rgba(9,10,10,.91),rgba(9,10,10,.91)),url('/images/portfolio-collage-bg.webp')!important;background-size:cover!important;background-position:center!important;background-attachment:fixed!important}
+#work.directory-expanded{background-color:#0e0f0f!important;background-image:linear-gradient(rgba(9,10,10,.91),rgba(9,10,10,.91)),url('/images/portfolio-background-v2.png')!important;background-size:cover!important;background-position:center!important;background-attachment:fixed!important}
 #work .directory-stage{max-width:1680px;padding-top:clamp(106px,14vh,146px)}
 #work .directory-title-row{display:flex;flex-direction:row;align-items:baseline;gap:15px}
 #work .directory-mega-title{font-family:Gotham,Arial,sans-serif;font-size:clamp(13px,1.2vw,17px);line-height:1.2;letter-spacing:.11em;color:var(--red)}
@@ -230,7 +230,7 @@
 @media(max-width:780px){#work .directory-scene-meta h3{font-size:15px}#work .directory-scene-translation{font-size:13px}}
 
 /* One shared fixed collage eliminates the horizontal join between sections. */
-body{background-color:#0e0f0f!important;background-image:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-collage-bg.webp')!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;background-attachment:fixed!important}
+body{background-color:#0e0f0f!important;background-image:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-background-v2.png')!important;background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;background-attachment:fixed!important}
 main>section:not(#hero),.contact-finale,.site-footer,#work.directory-expanded{background:transparent!important}
 
 /* The same four card elements move from the deck into their overview slots. */

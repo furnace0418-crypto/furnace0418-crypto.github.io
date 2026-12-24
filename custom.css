@@ -131,7 +131,7 @@ body::after{top:86px}
 main > #work ~ section,
 .site-footer{
   background-color:#181817;
-  background-image:linear-gradient(rgba(17,17,17,.965),rgba(17,17,17,.965)),url('/images/portfolio-collage-bg.webp');
+  background-image:linear-gradient(rgba(17,17,17,.965),rgba(17,17,17,.965)),url('/images/portfolio-background-v2.png');
   background-size:cover;
   background-position:center center;
   background-repeat:no-repeat;
@@ -142,7 +142,7 @@ main > #work ~ section,
 /* The directory fades over the same stationary backdrop as the following sections. */
 main>#work.directory-expanded{
  background-color:#181817;
- background-image:linear-gradient(rgba(17,17,17,.965),rgba(17,17,17,.965)),url('/images/portfolio-collage-bg.webp');
+ background-image:linear-gradient(rgba(17,17,17,.965),rgba(17,17,17,.965)),url('/images/portfolio-background-v2.png');
  background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;
  position:relative;isolation:isolate;
 }
@@ -601,7 +601,7 @@ main>#work.directory-expanded{
 html,body{background:#0e0f0f}
 main>section:not(#hero),.contact-finale,.site-footer{
   background-color:#0e0f0f!important;
-  background-image:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-collage-bg.webp')!important;
+  background-image:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-background-v2.png')!important;
   background-size:cover!important;
   background-position:center!important;
   background-repeat:no-repeat!important;

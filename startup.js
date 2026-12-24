@@ -4,6 +4,7 @@
   const status = overlay.querySelector('.startup-status');
   const retry = overlay.querySelector('.startup-retry');
   const criticalImages = [
+    '/images/startup-wordmark.png',
     '/images/index/hero-poster.webp',
     '/images/index/cards/profile-furnace-card.webp',
     '/images/index/cards/santiago-project-card-small.webp',

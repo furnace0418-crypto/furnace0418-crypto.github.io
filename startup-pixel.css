@@ -38,3 +38,7 @@ html.is-loading #root{opacity:0}
 .startup-status{font-family:Gotham,Arial,sans-serif;font-weight:700;font-size:11px;letter-spacing:1px}
 .startup-retry{order:3}
 .startup-inner::after{display:none}
+#site-startup .startup-inner{width:min(520px,calc(100vw - 64px))}
+#site-startup .startup-name{margin-bottom:20px;line-height:0;letter-spacing:0;mix-blend-mode:screen}
+#site-startup .startup-name img{display:block;width:100%;height:auto;object-fit:contain}
+#site-startup .startup-name::after{display:none}

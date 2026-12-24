@@ -2,7 +2,7 @@
 @media (hover:none) and (pointer:coarse){
   html{background:#0e0f0f}
   body{isolation:isolate;background:#0e0f0f!important}
-  body::before{content:''!important;display:block!important;position:fixed!important;inset:0!important;z-index:-1!important;pointer-events:none!important;opacity:1!important;mix-blend-mode:normal!important;background:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-collage-bg.webp') center / cover no-repeat!important;transform:translateZ(0)}
+  body::before{content:''!important;display:block!important;position:fixed!important;inset:0!important;z-index:-1!important;pointer-events:none!important;opacity:1!important;mix-blend-mode:normal!important;background:linear-gradient(rgba(10,11,11,.84),rgba(10,11,11,.84)),url('/images/portfolio-background-v2.png') center / cover no-repeat!important;transform:translateZ(0)}
   main>section:not(#hero),.contact-finale,.site-footer{background:transparent!important}
   #ip .ip-accordion .ag-panel__media::after{display:none!important}
   #ip .ip-accordion .ag-panel__media img{opacity:1!important;filter:none!important;mask-image:none!important;-webkit-mask-image:none!important}
