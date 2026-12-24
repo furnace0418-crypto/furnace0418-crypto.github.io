@@ -1,16 +1,16 @@
 .phone-rotate{display:none}
-.phone-rotate-start{margin-top:26px;padding:13px 24px;border:1px solid #c84349;border-radius:24px;background:#c84349;color:#f1eee8;font:700 13px Gotham,Arial,sans-serif;cursor:pointer}
+.phone-rotate-start{margin-top:26px;padding:13px 24px;border:1px solid #f2f0ec;border-radius:24px;background:#f2f0ec;color:#f1eee8;font:700 13px Gotham,Arial,sans-serif;cursor:pointer}
 .phone-rotate .phone-rotate-help{margin-top:14px;max-width:280px;font-size:11px;line-height:1.7}
 html.phone-is-landscape .phone-rotate{display:none!important}
 html.phone-is-landscape:not(.is-loading),html.phone-is-landscape:not(.is-loading) body{overflow:auto!important}
 @media (hover:none) and (pointer:coarse) and (max-width:600px) and (orientation:portrait){
   html,body{overflow:hidden!important}
   .phone-rotate{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;box-sizing:border-box;background:radial-gradient(ellipse at center,#24191c,#0d0e10 70%);color:#f1eee8;text-align:center;font-family:Gotham,Arial,sans-serif}
-  .phone-rotate-icon{width:44px;height:76px;border:2px solid #f1eee8;border-radius:10px;position:relative;transform:rotate(-90deg);margin-bottom:36px;box-shadow:0 0 30px #c8434926}
-  .phone-rotate-icon::after{content:'';position:absolute;bottom:5px;left:50%;width:10px;height:3px;background:#c84349;border-radius:4px;transform:translateX(-50%)}
+  .phone-rotate-icon{width:44px;height:76px;border:2px solid #f1eee8;border-radius:10px;position:relative;transform:rotate(-90deg);margin-bottom:36px;box-shadow:0 0 30px #f2f0ec26}
+  .phone-rotate-icon::after{content:'';position:absolute;bottom:5px;left:50%;width:10px;height:3px;background:#f2f0ec;border-radius:4px;transform:translateX(-50%)}
   .phone-rotate h2{font-size:24px;letter-spacing:-1px;margin:0 0 14px}
   .phone-rotate p{font-size:13px;line-height:1.8;color:#aaa6a1;margin:0}
-  .phone-rotate small{font-size:10px;letter-spacing:2px;color:#c84349;margin-top:22px}
+  .phone-rotate small{font-size:10px;letter-spacing:2px;color:#f2f0ec;margin-top:22px}
 }
 @media (hover:none) and (pointer:coarse) and (max-height:600px) and (orientation:landscape){
   #ip .ip-accordion{height:max(280px,76svh)!important}
