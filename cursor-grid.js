@@ -24,7 +24,7 @@
       const age=(now-p.t)/950;if(age>=1){points.delete(key);continue;}
       const alpha=(1-age)*(1-age)*p.strength;
       ctx.strokeStyle=`rgba(241,238,232,${alpha*.25})`;ctx.lineWidth=.65;ctx.strokeRect(p.x+.5,p.y+.5,step,step);
-      ctx.strokeStyle=`rgba(200,67,73,${alpha*.75})`;ctx.beginPath();ctx.moveTo(p.x-2,p.y);ctx.lineTo(p.x+2,p.y);ctx.moveTo(p.x,p.y-2);ctx.lineTo(p.x,p.y+2);ctx.stroke();
+      ctx.strokeStyle=`rgba(241,238,232,${alpha*.75})`;ctx.beginPath();ctx.moveTo(p.x-2,p.y);ctx.lineTo(p.x+2,p.y);ctx.moveTo(p.x,p.y-2);ctx.lineTo(p.x,p.y+2);ctx.stroke();
     }
     if(points.size)frame=requestAnimationFrame(draw);
   }
